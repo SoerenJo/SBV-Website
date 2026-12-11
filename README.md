@@ -8,8 +8,12 @@ Lehrerausbildung bei der Bezirksregierung Arnsberg.
 
 ## Deployment
 
-Gehostet über Cloudflare Pages, Quelle: `master`-Branch, Root-Verzeichnis. Jeder Push auf
-`master` löst automatisch einen neuen Build/Deploy aus (kein manueller Schritt nötig).
+Gehostet über Cloudflare (Worker `sbv-website` mit statischen Assets), Quelle: `master`-Branch,
+Root-Verzeichnis. Jeder Push auf `master` löst automatisch einen neuen Build/Deploy aus (kein
+manueller Schritt nötig).
+
+- `wrangler.jsonc` – Deploy-Konfiguration; `not_found_handling: "404-page"` liefert `404.html` bei unbekannten Adressen aus
+- `.assetsignore` – Dateien, die nicht öffentlich ausgeliefert werden (README, `serve.py`, `Dokumente/` usw.)
 
 ## Lokal ansehen
 

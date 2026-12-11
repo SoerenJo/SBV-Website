@@ -1,0 +1,10 @@
+.assetsignore
+.DS_Store
+.git
+.gitignore
+.claude
+Dokumente
+node_modules
+README.md
+serve.py
+wrangler.jsonc

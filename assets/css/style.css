@@ -30,6 +30,7 @@ a {
   text-decoration: underline;
 }
 a:hover { color: var(--navy-dark); }
+a[href^="tel:"] { white-space: nowrap; }
 
 :focus-visible {
   outline: 3px solid var(--navy);
