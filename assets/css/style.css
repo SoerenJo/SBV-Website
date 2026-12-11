@@ -217,6 +217,19 @@ a[target="_blank"]::after { content: " ↗" / " (öffnet in neuem Tab)"; }
   border-left-color: var(--navy);
 }
 
+.past {
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 0 1.25rem;
+}
+.past summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--navy);
+  padding: 0.9rem 0;
+}
+.past[open] { padding-bottom: 1rem; }
+
 .download-list {
   list-style: none;
   margin: 1rem 0;
